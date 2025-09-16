@@ -1,8 +1,17 @@
 # create transation
-
 POST http://localhost:8080/create-transaction
 Content-Type: application/json
 
 {
-    "prompt": "Trabalhei em um freela na criação de um sistema para padaria e cobre 30 mil"
+ "prompt": "Paguei a agua e custou 80 reais"
 }
+
+###
+
+# get transactions recents
+GET http://localhost:8080/get-transactions-recent
+
+###
+
+# get transactions all 
+GET http://localhost:8080/get-all-transactions?name=&categories=&pageIndex=1
